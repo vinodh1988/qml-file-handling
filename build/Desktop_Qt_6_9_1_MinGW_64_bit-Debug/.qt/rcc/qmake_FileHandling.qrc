@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/FileHandling">
+    <file alias="qmldir">D:/qml/FileHandling/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/FileHandling/qmldir</file>
+  </qresource>
+</RCC>
+

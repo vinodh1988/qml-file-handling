@@ -1,0 +1,4 @@
+module FileHandling
+typeinfo appFileHandling.qmltypes
+prefer :/qt/qml/FileHandling/
+
